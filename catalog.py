@@ -4,4 +4,4 @@ import httpx
 
 
 def read_catalog_title(body: bytes) -> str:
-    return httpx.Response(200, content=body).text  # The export uses UTF-16 with a byte-order mark.
+    return httpx.Response(200, content=body, default_encoding="utf-16").text  # The export uses UTF-16 with a byte-order mark.
